@@ -1,0 +1,98 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "tenSanPham": "Iphone X",
+      "gia": 1000,
+      "loaiSanPham": "Điện thoại"
+    },
+    {
+      "id": "2",
+      "tenSanPham": "Samsung Note 10",
+      "gia": 1200,
+      "loaiSanPham": "Điện thoại"
+    },
+    {
+      "id": "3",
+      "tenSanPham": "Dell Vostrol 5302",
+      "gia": 400,
+      "loaiSanPham": "Laptop"
+    },
+    {
+      "id": "4",
+      "tenSanPham": "Acer 5302",
+      "gia": 600,
+      "loaiSanPham": "Laptop"
+    },
+    {
+      "id": "5",
+      "tenSanPham": "Iphone 8 plus 128GB",
+      "gia": 500,
+      "loaiSanPham": "Điện thoại"
+    },
+    {
+      "id": "6",
+      "tenSanPham": "Oppo F10",
+      "gia": 350,
+      "loaiSanPham": "Điện thoại"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "maDonHang": "200",
+      "productId": "1",
+      "ngayMua": "2020-03-21",
+      "soLuong": 1,
+      "tongTien": 1000
+    },
+    {
+      "id": "2",
+      "maDonHang": "201",
+      "productId": "2",
+      "ngayMua": "2020-03-15",
+      "soLuong": 2,
+      "tongTien": 2400
+    },
+    {
+      "id": "3",
+      "maDonHang": "202",
+      "productId": "3",
+      "ngayMua": "2019-01-11",
+      "soLuong": 3,
+      "tongTien": 1200
+    },
+    {
+      "id": "4",
+      "maDonHang": "203",
+      "productId": "4",
+      "ngayMua": "2020-12-11",
+      "soLuong": 1,
+      "tongTien": 600
+    },
+    {
+      "id": "5",
+      "maDonHang": "204",
+      "productId": "5",
+      "ngayMua": "2018-08-15",
+      "soLuong": 2,
+      "tongTien": 1000
+    },
+    {
+      "id": "6",
+      "maDonHang": "205",
+      "productId": "6",
+      "ngayMua": "2020-06-09",
+      "soLuong": 3,
+      "tongTien": 1050
+    },
+    {
+      "maDonHang": "207",
+      "productId": "1",
+      "ngayMua": "2026-08-13",
+      "soLuong": 3,
+      "tongTien": 3000,
+      "id": "N3UzpUL"
+    }
+  ]
+}
